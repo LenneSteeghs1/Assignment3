@@ -8,6 +8,7 @@ This GitHub repository contains multiple *decide if this is what we want* Jupyte
 
 
 To invesigate how EV adoption can be influenced by policy mechanisms, the two following mechanisms have been applied varying either/ or intensity and timing:
+
 1. Capital Infrastructure shock
 2.  Targeted Hub Seeding
 
@@ -19,8 +20,8 @@ Run: !pip install "mesa<3" networkx numpy pandas matplotlib
 *put the files we have down once we have decides if we want one or more seperate notebooks*
 
 Visualisations for the BA network and ER network can be found on Cosmograph:
-BA https://run.cosmograph.app/public/6fbc2fde-bda4-4598-b83e-89c69d556e31 
-ER https://run.cosmograph.app/public/bcaedfb9-ed25-4e56-a068-9661ca174ce5
+* BA https://run.cosmograph.app/public/6fbc2fde-bda4-4598-b83e-89c69d556e31 
+* ER https://run.cosmograph.app/public/bcaedfb9-ed25-4e56-a068-9661ca174ce5
 
 ## Run order (*keep this if we decide to use seperate notebooks*)
 
@@ -34,8 +35,8 @@ Part 1: Baseline System Analysis(Mean-Field Tipping Landscape)
 Part 2: Network Structure Analysis (Random vs. Scale-Free)
 
 Part 3: Policy Intervention Design and Evaluation (for both policy mechanisms):
-seed base used: 2026
-number of trials: 50
+* seed base used: 2026
+* number of trials: 50
 
 ## Acknowledgements
 The Notebook is based on the example code provided in the Model-Based-Decisions-Code- Assignment 3
