@@ -7,14 +7,17 @@ This GitHub repository contains multiple *decide if this is what we want* Jupyte
 * Part 3: Policy Intervention Design and Evaluation
 
 
-To invesigate how EV adoption can be influenced by policy mechanisms, the two following mechanisms have been applied varying either/ or intensity and timing:
+To invesigate in Part 3 how EV adoption can be influenced by policy mechanisms, the two following mechanisms have been applied varying either/ or intensity and timing:
 
 1. Capital Infrastructure shock
 2.  Targeted Hub Seeding
 
 ## Requirements
 To run the notebook it needs Mesa 2.x (tested with 2.4.0)
-Run: !pip install "mesa<3" networkx numpy pandas matplotlib
+
+Run:
+
+!pip install "mesa<3" networkx numpy pandas matplotlib
 
 ## Files in this folder
 *put the files we have down once we have decides if we want one or more seperate notebooks*
@@ -24,6 +27,10 @@ Visualisations for the BA network and ER network can be found on Cosmograph:
 * ER https://run.cosmograph.app/public/bcaedfb9-ed25-4e56-a068-9661ca174ce5
 
 ## Run order (*keep this if we decide to use seperate notebooks*)
+The code used for each part of the assignment is split into 3 seperate notebooks. To match the report these notebooks should be run in the following order:
+1. ...
+2. ...
+3. ...
 
 The cells in each notebook should be run from top to bottom.
 
