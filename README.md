@@ -33,7 +33,7 @@ Visualisations for the BA network and ER network can be found on Cosmograph:
 * BA https://run.cosmograph.app/public/6fbc2fde-bda4-4598-b83e-89c69d556e31 
 * ER https://run.cosmograph.app/public/bcaedfb9-ed25-4e56-a068-9661ca174ce5
 
-## Run order (*keep this if we decide to use seperate notebooks*)
+## Run order
 The code used for each part of the assignment is split into 4 seperate notebooks. To match the report the notebooks should be run in the following order:
 1. ev_part1_baseline.ipynb
 2. ev_part2.ipynb
