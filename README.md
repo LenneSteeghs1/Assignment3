@@ -1,6 +1,6 @@
 # Assignment3: EV Adoption, Coordination, and Policy Intervention
 
-This GitHub repository contains multiple Jupyter Notebooks for Assignment 3-EV adoption, coordination traps and policy intervention. This assignment investigates electric vehicles (EVs) in comparison to internal combustion engines (ICEs) adoption across 3 parts:
+This GitHub repository contains multiple Jupyter Notebooks for Assignment 3-EV adoption, coordination traps and policy intervention. This assignment investigates electric vehicle (EV) adoption across 3 parts:
 * **Part 1**: Baseline System Analysis (Mean-Field Tipping Landscape)
 * **Part 2**: Network Structure Analysis (Random vs. Scale-Free)
 * **Part 3**: Policy Intervention Design and Evaluation
