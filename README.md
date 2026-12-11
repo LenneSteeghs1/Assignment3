@@ -38,7 +38,7 @@ The code used for each part of the assignment is split into 4 seperate notebooks
 1. ev_part1_baseline.ipynb
 2. ev_part2.ipynb
 3. ev_part3_infrastructure_capital_shock.ipynb
-4. Part 3_hub seeding.ipynb
+4. Part 3_hub_seeding.ipynb
 
 The cells in each notebook should be run from top to bottom.
 
