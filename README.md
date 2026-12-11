@@ -16,7 +16,9 @@ Depending on the mechanism, either the intensity, or the timing or both have bee
 ## Requirements
 The notebooks require Mesa 2.x (tested with 2.4.0) to run. If it is not installed yet, run:  
 
-```bash !pip install "mesa<3" networkx numpy pandas matplotlib ```
+```bash
+!pip install "mesa<3" networkx numpy pandas matplotlib
+```
 
 ## Files in this folder
 - `ev_part1_baseline.ipynb` - part 1 of the assignment containing the baseline system analysis of a fully connected network. Includes Figure 1 (Baseline Tipping Landscape ($X^*$ over $X_0, I_0$)
