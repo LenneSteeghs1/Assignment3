@@ -24,7 +24,7 @@ The notebooks require Mesa 2.x (tested with 2.4.0) to run. If it is not installe
 - `ev_part1_baseline.ipynb` - part 1 of the assignment containing the baseline system analysis of a fully connected network. Includes Figure 1 (Baseline Tipping Landscape ($X^*$ over $X_0, I_0$)
 - `ev_part2_networks.ipynb` - part 2 of the assignment containing the network structure analysis of the Erdős–Rényi and Barabási–Albert networks. Includes Figure 2 (Network Structure Comparison (ER vs. BA near Tipping))
 - `ev_part3_infrastructure_capital_shock.ipynb` - part 3 of the assignment containing the policy intervention design and evaluation of the Infrastructure Capital Shock mechanism. Includes Figure 3a (Infrastructure Capital Shock vs. Unforced Baseline (BA Network, N=200))
-- `Part 3_hub seeding.ipynb` - part 3 of the assignment containing the policy intervention design and evaluation of the Targeted Hub Seeding mechanism. Includes Figure 3b (Targeted hub seeding vs. baseline (BA network, N=200))
+- `Part 3_hub_seeding.ipynb` - part 3 of the assignment containing the policy intervention design and evaluation of the Targeted Hub Seeding mechanism. Includes Figure 3b (Targeted hub seeding vs. baseline (BA network, N=200))
 - `figure2_ER_vs_BA.png` - Figure 2 (Network Structure Comparison (ER vs. BA near Tipping)
 
 Figures 1, 3a and 3b are stored in `plots/`.
